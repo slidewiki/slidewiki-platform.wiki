@@ -101,3 +101,46 @@ swal({
 });
 ```
 
+## Extra
+
+* Instead of _text_ you could use _html_ in order to have styled content
+* Decide on your own if _allowEscapeKey_ and _allowOutsideClick_ should be used
+
+## Complex modals
+
+Use semantic-ui modals!
+
+In that you have a structure:
+
+```
+<div class="ui modal">
+  <div class="header">
+    Modal Title
+  </div>
+  <div class="content">
+    Your content. Like filechooser, slideshow or video.
+  </div>
+  <div class="actions">
+    <div class="ui approve button">OK</div>
+    <div class="ui cancel button">Cancel</div>
+  </div>
+</div>
+```
+On which you bind a button handling:
+
+```
+$('.ui.modal').modal({
+    onDeny: function(){
+        //console.log('modal cancelled');
+        $('.ui.small.modal').modal('hide');//Added to remove duplicate modals
+    },
+    onApprove : function(data) {
+        //console.log('modal clicked on approve', data);
+        this.handleSubmit();
+        $('.ui.small.modal').modal('hide');
+    }
+});
+```
+
+You could style how you want and need it.
+Also the buttons could be panels with stuff in there.
