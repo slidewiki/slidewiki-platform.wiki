@@ -13,10 +13,19 @@ This page describes how to create modals and notifications.
 
 # How to
 
+## General
+
 1. Just use JavaScript - no HTML in the _render_ function needed
 2. Make sure you set _buttonsStyling_ to false `buttonsStyling: false`
 3. Set the semantic-ui button classes you will need in _confirmButtonClass_ and _cancelButtonClass_
 4. Use functions of the component as callbacks (or then functions)
+
+## Callbacks
+
+Every call returns a promise on which _then_ could be applied.
+Just pass two functions to _then_:
+`.then(() => {/* Confirmed */}, (reason) => {/* Canceled */})`
+Where _reason_ in the second function could be the string _cancel_, _overlay_, _close_, or _timer_
 
 # Examples
 
@@ -77,4 +86,18 @@ swal({
 ```
 Remark: Optional close button on the right top corner
 
-### 
+### Self closing modal (Notification)
+
+```
+swal({
+  type: 'info',
+  title: 'Auto close alert!',
+  text: 'I will close in 2 seconds.',
+  timer: 2000,
+  showCloseButton: false,
+  showCancelButton: false,
+  allowEscapeKey: false,
+  showConfirmButton: false
+});
+```
+
