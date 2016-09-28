@@ -113,16 +113,16 @@ Use semantic-ui modals!
 In that you have a structure:
 
 ```
-<div class="ui modal">
-  <div class="header">
+<div role="dialog" class="ui modal" aria-labelledby="dialog1Title" aria-describedby="dialog1Desc">
+  <div class="header" id="dialog1Title">
     Modal Title
   </div>
-  <div class="content">
+  <div class="content" id="dialog1Desc">
     Your content. Like filechooser, slideshow or video.
   </div>
   <div class="actions">
-    <div class="ui approve button">OK</div>
-    <div class="ui cancel button">Cancel</div>
+    <div class="ui approve button" role="button" tabindex=0>OK</div>
+    <div class="ui cancel button" role="button" tabindex=0>Cancel</div>
   </div>
 </div>
 ```
