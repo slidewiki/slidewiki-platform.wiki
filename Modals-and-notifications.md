@@ -22,11 +22,59 @@ This page describes how to create modals and notifications.
 
 ### Error
 
-`swal({`
-  `title: 'Error',`
-  `text: "Nooooooo",`
-  `type: 'error',`
-  `confirmButtonText: 'Yes, delete it!',`
-  `confirmButtonClass: 'ui button',`
-  `buttonsStyling: false`
-`})`
+```
+swal({
+  title: 'Error',
+  text: "Nooooooo",
+  type: 'error',
+  confirmButtonText: 'Confirmed',
+  confirmButtonClass: 'negative ui button',
+  buttonsStyling: false
+})
+```
+
+### Warning
+
+```
+swal({
+  title: 'Warning',
+  text: "This will not work",
+  type: 'warning',
+  confirmButtonText: 'Confirmed',
+  confirmButtonClass: 'ui orange button',
+  buttonsStyling: false
+})
+```
+
+### Success
+
+```
+swal({
+  title: 'Success',
+  text: "It worked!",
+  type: 'success',
+  confirmButtonText: 'Confirmed',
+  confirmButtonClass: 'positive ui button',
+  buttonsStyling: false
+})
+```
+
+### Decision
+
+```
+swal({
+  title: 'Question',
+  text: "A or B?",
+  type: 'question',
+  showCloseButton: true,
+  showCancelButton: true,
+  confirmButtonText: 'A',
+  confirmButtonClass: 'ui olive button',
+  cancelButtonText: 'B',
+  cancelButtonClass: 'ui pink button',
+  buttonsStyling: false
+})
+```
+Remark: Optional close button on the right top corner
+
+### 
