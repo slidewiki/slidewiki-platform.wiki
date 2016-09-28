@@ -1,0 +1,32 @@
+In order to have same looking modals and notifications in each component, we decided to use sweetalert2 with semantic-ui.
+
+This page describes how to create modals and notifications.
+
+## Preconditions
+
+* Know how to [style buttons with semantic-ui](http://semantic-ui.com/elements/button.html)
+* Use [the sweetalert2 documentation](https://limonte.github.io/sweetalert2/) as a basis
+
+## Remarks
+
+* If you need a more complex modal then just use [semantic-ui modal](http://semantic-ui.com/modules/modal.html)
+
+# How to
+
+1. Just use JavaScript - no HTML in the _render_ function needed
+2. Make sure you set _buttonsStyling_ to false `buttonsStyling: false`
+3. Set the semantic-ui button classes you will need in _confirmButtonClass_ and _cancelButtonClass_
+4. Use functions of the component as callbacks (or then functions)
+
+# Examples
+
+### Error
+
+`swal({`
+  `title: 'Error',`
+  `text: "Nooooooo",`
+  `type: 'error',`
+  `confirmButtonText: 'Yes, delete it!',`
+  `confirmButtonClass: 'ui button',`
+  `buttonsStyling: false`
+`})`
