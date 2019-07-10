@@ -155,18 +155,3 @@ This list contains all pages on SlideWiki. To help identifying problems on speci
 * ID: #P29
 * URL: /deck/:id/_/slide/:slideId/:slideId::version/edit
 * Example URL: https://slidewiki.org/deck/128608/_/slide/842862-2/842862-2:1/edit
-
-### 
-* ID: #P
-* URL: /
-* Example URL: https://slidewiki.org/
-
-### 
-* ID: #P
-* URL: /
-* Example URL: https://slidewiki.org/
-
-### 
-* ID: #P
-* URL: /
-* Example URL: https://slidewiki.org/
