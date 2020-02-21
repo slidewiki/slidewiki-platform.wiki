@@ -1,14 +1,15 @@
 # Step-by-step installation guide for running SlideWiki locally on Windows 
 
-## Install Node.js
+# Installation 
+### 1. Install Node.js
 _(In case you don't have Node.js installed already)_
 Go to https://nodejs.org/en/, download and install Node.js (version 12.X, LTS version)
 
-## Install Git 
+### 2. Install Git 
 _(In case you don't have Git installed already)_
 Go to https://git-scm.com/, download and install Git (the newest version available). In the installer, use all the default options by just pressing Next for each step.
 
-## Install SlideWiki
+### 3. Install SlideWiki
 
 * Open the "PowerShell" program in Windows
 * Go to your Documents folder: `cd ~/Documents`
@@ -22,7 +23,7 @@ Go to https://git-scm.com/, download and install Git (the newest version availab
 * Now run `npm run dev` (in case you get a message from Windows Defender, click Allow access) 
 * You should be possible to visit SlideWiki at http://localhost:3000
 
-## Running a specific branch
+### Running a specific branch
 
 If you followed the installation instructions from above, you are running the _master_ branch. In order to switch branches:
 
