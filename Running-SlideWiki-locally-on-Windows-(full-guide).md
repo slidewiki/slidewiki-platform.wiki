@@ -18,7 +18,7 @@ Go to https://git-scm.com/, download and install Git (the newest version availab
 * Install the packages by running: `npm install` (this could take some time and it is normal if warnings are displayed during this process) 
 * Create the config file: `cp ./configs/microservices.sample.js ./configs/microservices.js`
 
-## Run SlideWiki
+# Run SlideWiki
 * Ensure you are in the SlideWiki directory (if you just followed the installation instructions, you already are in the right directory. Otherwise: `cd ~/Documents/slidewiki-platform`)
 * Now run `npm run dev` (in case you get a message from Windows Defender, click Allow access) 
 * You should be possible to visit SlideWiki at http://localhost:3000
